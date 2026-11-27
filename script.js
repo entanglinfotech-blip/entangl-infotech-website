@@ -1,33 +1,6 @@
-const menuButton = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector(".nav-links");
-
-menuButton.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuButton.setAttribute("aria-expanded", String(isOpen));
-  menuButton.textContent = isOpen ? "✕" : "☰";
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuButton.setAttribute("aria-expanded", "false");
-    menuButton.textContent = "☰";
-  });
-});
-
-document.getElementById("year").textContent = new Date().getFullYear();
-
-// Email hand-off: replace the placeholder address in index.html before publishing.
-document.getElementById("contactForm").addEventListener("submit", event => {
-  event.preventDefault();
-  const form = new FormData(event.currentTarget);
-  const recipient = "YOUR_EMAIL@example.com"; // Replace with your business email.
-  const subject = encodeURIComponent("Website enquiry: " + form.get("interest"));
-  const body = encodeURIComponent(
-    "Name: " + form.get("name") + "\n" +
-    "Email: " + form.get("email") + "\n" +
-    "Interest: " + form.get("interest") + "\n\n" +
-    "Message:\n" + form.get("message")
-  );
-  window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
-});
+const menu=document.querySelector(".menu"),links=document.querySelector(".links");
+if(menu){menu.addEventListener("click",()=>{links.classList.toggle("open");menu.textContent=links.classList.contains("open")?"✕":"☰";});}
+if(links){links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{links.classList.remove("open");if(menu)menu.textContent="☰";}));}
+const yr=document.querySelectorAll(".year");yr.forEach(x=>x.textContent=new Date().getFullYear());
+const form=document.querySelector("#contactForm");
+if(form){form.addEventListener("submit",e=>{e.preventDefault();const d=new FormData(form);const email="YOUR_EMAIL@example.com";const subject=encodeURIComponent("Website enquiry - "+d.get("interest"));const body=encodeURIComponent("Name: "+d.get("name")+"\\nEmail: "+d.get("email")+"\\nPhone: "+d.get("phone")+"\\nInterest: "+d.get("interest")+"\\nMessage: "+d.get("message"));location.href=`mailto:${email}?subject=${subject}&body=${body}`;});}

@@ -1,35 +1,43 @@
-ENTANGL INFOTECH WEBSITE - QUICK START
+ENTANGL INFOTECH - FOUR PAGE WEBSITE
+=====================================
 
-FILES
-- index.html  : Website content and page structure
-- style.css   : Colours, layout, typography and mobile styling
-- script.js   : Mobile navigation and enquiry form email hand-off
+PAGES
+- about.html       About Us
+- services.html    Services
+- upskilling.html  Technology Upskilling
+- contact.html     Contact
+- style.css        Shared responsive styling
+- script.js        Mobile menu, year and enquiry email hand-off
 
-PREVIEW ON YOUR COMPUTER
-1. Extract this ZIP file.
-2. Open the extracted folder.
-3. Double-click index.html. It will open in your browser.
-4. Internet access is needed for the optional Google Fonts.
+PREVIEW
+1. Extract this ZIP.
+2. Double-click about.html to open the site.
+3. Use the top navigation to move between the four pages.
+4. All pages share the same navigation and footer.
 
-IMPORTANT: PERSONALIZE BEFORE PUBLISHING
-Open index.html in Notepad or a code editor and replace:
-- YOUR_EMAIL@example.com with your real business email (both occurrences).
-- "Add your business location" with your location, or remove that line.
-- Review every service and course description and adjust it to match your actual offerings.
-The contact form opens the visitor's email application. It does not store or send enquiries by itself.
-For a hosted form that works without the visitor's email app, connect a form service such as Formspree or another form backend.
+BEFORE PUBLISHING
+- Replace YOUR_EMAIL@example.com in contact.html and script.js.
+- Replace the placeholder phone number and location in contact.html.
+- Review the service descriptions and course list to match your actual offerings.
+- Add only confirmed company history, founder names, awards, certifications, learner counts, placement statistics and testimonials. No such claims have been invented in this starter site.
+- Course durations, fees, schedules and enrolment links are intentionally not fabricated.
+- The enquiry form opens the visitor's email application; it does not store form submissions. Connect Formspree or another form backend for direct online form submissions.
 
-PUBLISH FREE USING GITHUB PAGES
-1. Sign in at https://github.com/
-2. Create a new PUBLIC repository, for example: entangl-infotech-site
-3. Upload index.html, style.css and script.js to the repository root.
-4. Open repository Settings -> Pages.
-5. Under Build and deployment, choose Deploy from a branch.
-6. Choose branch main and folder /(root), then Save.
-7. Wait a few minutes. GitHub will show your public website URL in Settings -> Pages.
+PUBLISH FREE WITH GITHUB PAGES
+1. Sign in to https://github.com/
+2. Create a PUBLIC repository, e.g. entangl-infotech.
+3. Upload all six files to the repository root (not inside another folder).
+4. Open Settings -> Pages.
+5. Under Build and deployment, select Deploy from a branch.
+6. Select branch main and folder /(root), then Save.
+7. Wait for GitHub Pages to publish. The URL appears in Settings -> Pages.
 
-You can update content later by editing index.html in GitHub and committing the change.
-GitHub Pages free hosting is for public repositories on GitHub Free. A custom domain is optional and usually costs extra.
+The free address will look like:
+https://YOUR-GITHUB-USERNAME.github.io/entangl-infotech/
 
-NO BUILD TOOLS REQUIRED
-This is a static HTML/CSS/JavaScript website. No npm, framework or paid software is required.
+You can connect a separately purchased .com or .in domain later in Settings -> Pages -> Custom domain.
+No build tools, paid themes, npm or framework are required.
+
+
+CONTENT UPDATE
+Services page contains only these three service categories: IT Consulting Services; Technology Training Services for Corporate and Retail; Cloud and Data Management Services. Technology Upskilling includes a Forward Deployed Engineer (FDE) learning path and course card.

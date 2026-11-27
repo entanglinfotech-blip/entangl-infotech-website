@@ -4,7 +4,7 @@ ENTANGL INFOTECH - FOUR PAGE WEBSITE
 PAGES
 - about.html       About Us
 - services.html    Services
-- upskilling.html  Technology Upskilling
+- upskilling.html  Technology Skill Devleopment COurses
 - contact.html     Contact
 - style.css        Shared responsive styling
 - script.js        Mobile menu, year and enquiry email hand-off
